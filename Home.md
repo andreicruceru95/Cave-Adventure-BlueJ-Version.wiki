@@ -113,10 +113,11 @@ This will give the player chance of double hit.
 <li><strong>Spirit Trinket</strong> - can be obtained by completing the jeweller's quest</li>
 This will give the player chance of evasion(dodge an attack).
 </ol>
-## The player's items can be improved at the blacksmith.
-## After completing the old lady and/or jeweller quest, the items will be activated and the enhance option will appear at the blacksmith.
 
-## The player receives a teleport stone after talking to a drunk man in the Fortress.
+### The player's items can be improved at the blacksmith.
+### After completing the old lady and/or jeweller quest, the items will be activated and the enhance option will appear at the blacksmith.
+
+### The player receives a teleport stone after talking to a drunk man in the Fortress.
 After obtaining the stone, an option of quick teleport will appear.
 Using this option, will allow the player to quick-travel between discovered maps.
 The Tower map will not be one of the options. 

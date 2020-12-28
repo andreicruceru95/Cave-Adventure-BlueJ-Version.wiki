@@ -156,7 +156,7 @@ in the tower, there are the following monsters:
 
 <li><strong>Level 2</strong> - Poison spiders
 
-![T1](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/Tower%20lvl-2-3.JPG)
+![T1](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/tower-2-3.JPG)
 </li>
 <li><strong>Level 3</strong> - Demons
 

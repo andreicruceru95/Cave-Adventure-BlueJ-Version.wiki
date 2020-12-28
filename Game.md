@@ -96,8 +96,16 @@ If the player kills the Red Dragon, he will be sent back to the spider cave.
 Each one of them have 47 rows x 35 columns, except the Tower, which has an approximate 17 rows X 17 columns, shaped more like a circle.
 
 <ol>
-<li><strong>Fortress</strong> - The first map</li>
+<li><strong>Fortress</strong> - The first map
+
+![Fortress1](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/Fortress.JPG)
+
+![fortress2](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/fortressBlueJ.JPG)
+</li>
 <li><strong>Town</strong> - West of the fortress, this map represents the outside of the fortress and it's connection with the outside - the forest.
+
+![Town](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/Town-map.JPG)
+</li>
 This map contains the first and weakest monsters of the game: Black Bears, White Tigers, Ape Throwers.
 For each species, there is a leader. 
 <ol><li><strong> Bera</strong> - is the strongest bear of all.</li>
@@ -107,28 +115,65 @@ For each species, there is a leader.
 North of the town there is a teleport which leads to the Forest - a new map.
 
 
-<li><strong>Forest</strong> - A maze. This map is connected to two other maps: <strong>Dessert</strong> and <strong>Mountain</strong>.</li>
+<li><strong>Forest</strong> - A maze. This map is connected to two other maps: <strong>Dessert</strong> and <strong>Mountain</strong>.
+
+![Forest](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/Forest.JPG)
+
+![forest2](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/Forest2-BlueJ.JPG)
+</li>
 
 The forest contains the same monsters as above, and two teleporters in north-east and south which the player must find.
  
-<li><strong>Mountain</strong> - in this map, the player must kill the <strong>Nine Tails</strong>. A strong, cursed fox with nine tails</li>
+<li><strong>Mountain</strong> - in this map, the player must kill the <strong>Nine Tails</strong>. A strong, cursed fox with nine tails
+
+![mountain](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/Mountain.JPG)
+
+![mountain2](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/Mountain-blueJ.JPG)
+</li>
+
 Killing this, will allow the player to enter the spider cave.
 In this map, the player will find: Polar Bears, Yeti, Abominable Snowman, and the Nine Tails Fox.
 
-<li><strong>Dessert</strong> - a plain map, that leads to the spider cave.</li>
+<li><strong>Dessert</strong> - a plain map, that leads to the spider cave.
+
+![dessert](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/Dessert-map.JPG)
+</li>
 The monsters in this map are Poison Spider, Red Scorpions, Albino Snakes.
 
-<li><strong>Spider Cave</strong> - home of the <strong>Spider Queen</strong></li>
+<li><strong>Spider Cave</strong> - home of the <strong>Spider Queen</strong>
+
+![spider cave](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/spider-cave-map.JPG)
+</li>
 The player must explore the cave and kill the queen to access the tower.
 The cave contains the same monsters as the dessert.
 
 <li><strong>Tower</strong> - a special map</li>
 in the tower, there are the following monsters:
-<ol><li><strong>Level 1</strong> - Poison spiders</li>
-<li><strong>Level 2</strong> - Demons</li>
-<li><strong>Level 3</strong> - Cursed Vampires</li>
-<li><strong>Level 4</strong> - Witches, Death</li>
-<li><strong>Level 5</strong> - Red Dragon</li></ol>
+<ol><li><strong>Level 1</strong> - White Tigers
+
+![T1](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/Tower%20lvl1.JPG)
+</li>
+
+<li><strong>Level 2</strong> - Poison spiders
+
+![T1](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/Tower%20lvl-2-3.JPG)
+</li>
+<li><strong>Level 3</strong> - Demons
+
+![t2](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/tower-3.JPG)
+</li>
+<li><strong>Level 4</strong> - Cursed Vampires
+
+![t3](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/tower-4.JPG)
+</li>
+<li><strong>Level 5</strong> - Witches, Death
+
+![t4](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/tower-5.JPG)
+</li>
+<li><strong>Level 6</strong> - Red Dragon
+
+![t5](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/tower-6.JPG)
+</li></ol>
 </ol>
 
 # Items
@@ -154,12 +199,20 @@ This will give the player chance of evasion(dodge an attack).
 </ol>
 
 ### The player's items can be improved at the blacksmith.
+
+![Blacksmith](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/Blacksmith.JPG)
 ### After completing the old lady and/or jeweller quest, the items will be activated and the enhance option will appear at the blacksmith.
+
+![blacksmith2](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/blacksmith-2.JPG)
 
 ### The player receives a teleport stone after talking to a drunk man in the Fortress.
 After obtaining the stone, an option of quick teleport will appear.
 Using this option, will allow the player to quick-travel between discovered maps.
 The Tower map will not be one of the options. 
+
+![teleport](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/quick-teleport-options.JPG)
+
+![teleport2](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/quick-teleport-options-full.JPG)
 
 ## Other Game items:
 <ol>
@@ -197,12 +250,26 @@ This will help the player understand the game.
 ## Quests
 Typing 'quest' during gameplay will print a list of active quests.
 
+![quest](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/quests.JPG)
+
 ## Show/hide items and player stats
 The player can chose weather or not the stats or items will appear on the screen during gameplay.
+
+![](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/show-items-command.JPG)
+
+![](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/show-items-2-command.JPG)
+
+![](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/show-stats-command.JPG)
+
+![](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/show-items-3-command.JPG)
 
 ## Player Location
 One of the help features is allowing the player to track it's progress through the map.
 The game records the player's surroundings after each move, and displays the progress through 'see location' command.
+
+![](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/Map-location.JPG)
+
+![](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/spider-cave-location.JPG)
 
 ## Heal
 The player can use potions by typing 'potion' at any point of the game.
@@ -210,12 +277,23 @@ The player can use potions by typing 'potion' at any point of the game.
 ## Database
 The player can see a list of game characters and a short description of each character by typing 'see database' at any point of the game.
 
+![](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/database.JPG)
+
+
 ## Monsters
 The player can see details of the game monsters including the attack power/health/ defence and also each drop.
+
+![](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/monsters.JPG)
 
 ## Drop chance
 Each monster has a chance of dropping an item or gold after death.
 The drop will be spawned on the map around the player.
+
+![](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/Mountain222.JPG)
+
+![](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/Town-drop.JPG)
+
+![](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/Town-drop-2.JPG)
 
 ## Inventory
 The player can see a list of items collected through the gameplay.

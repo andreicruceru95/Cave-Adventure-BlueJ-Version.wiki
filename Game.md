@@ -210,7 +210,7 @@ After obtaining the stone, an option of quick teleport will appear.
 Using this option, will allow the player to quick-travel between discovered maps.
 The Tower map will not be one of the options. 
 
-![teleport](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/quick-teleport-options.JPG)
+![teleport](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/quick-teleport-option.JPG)
 
 ![teleport2](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/quick-teleport-options-full.JPG)
 

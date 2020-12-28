@@ -61,35 +61,35 @@ Each one of them have 47 rows x 35 columns, except the Tower, which has an appro
 <li><strong>Town</strong> - West of the fortress, this map represents the outside of the fortress and it's connection with the outside - the forest.
 This map contains the first and weakest monsters of the game: Black Bears, White Tigers, Ape Throwers.
 For each species, there is a leader. 
-<ol><li>### Bera - is the strongest bear of all.</li>
-<li>### Tigris - the strongest tiger</li>
-<li>### Ape King - the king of the apes</li></ol>
+<ol><li><strong> Bera</strong> - is the strongest bear of all.</li>
+<li><strong>Tigris</strong> - the strongest tiger</li>
+<li><strong>Ape King</strong> - the king of the apes</li></ol>
 
 North of the town there is a teleport which leads to the Forest - a new map.
 
 
-<li><strong>## Forest</strong> - A maze. This map is connected to two other maps: Dessert and Mountain.</li>
+<li><strong>Forest</strong> - A maze. This map is connected to two other maps: <strong>Dessert</strong> and <strong>Mountain</strong>.</li>
 
 The forest contains the same monsters as above, and two teleporters in north-east and south which the player must find.
  
-<li><strong>## Mountain</strong> - in this map, the player must kill the Nine Tails. A strong, cursed fox with nine tails</li>
+<li><strong>Mountain</strong> - in this map, the player must kill the <strong>Nine Tails</strong>. A strong, cursed fox with nine tails</li>
 Killing this, will allow the player to enter the spider cave.
 In this map, the player will find: Polar Bears, Yeti, Abominable Snowman, and the Nine Tails Fox.
 
-<li><strong>## Dessert</strong> - a plain map, that leads to the spider cave.</li>
-The monsters in this map are Poison Spider, Red Scorpions, Albino Snakes.<
+<li><strong>Dessert</strong> - a plain map, that leads to the spider cave.</li>
+The monsters in this map are Poison Spider, Red Scorpions, Albino Snakes.
 
-<li><strong>## Spider Cave</strong> - home of the Spider Queen</li>
+<li><strong>Spider Cave</strong> - home of the <strong>Spider Queen</strong></li>
 The player must explore the cave and kill the queen to access the tower.
 The cave contains the same monsters as the dessert.
 
-<li><strong>## Tower</strong> - a special map</li>
+<li><strong>Tower</strong> - a special map</li>
 in the tower, there are the following monsters:
-<ol><li>Level 1 - Poison spiders</li>
-<li>Level 2 - Demons</li>
-<li>Level 3 - Cursed Vampires</li>
-<li>Level 4 - Witches, Death</li>
-<li>Level 5 - Red Dragon</li></ol>
+<ol><li><strong>Level 1</strong> - Poison spiders</li>
+<li><strong>Level 2</strong> - Demons</li>
+<li><strong>Level 3</strong> - Cursed Vampires</li>
+<li><strong>Level 4</strong> - Witches, Death</li>
+<li><strong>Level 5</strong> - Red Dragon</li></ol>
 </ol>
 
 # Items
@@ -99,19 +99,19 @@ There are over 20 items in the game.
 ~15 out of them can be picked up by the player.
 
 6 other are the player's items:
-<ol
-<li>## Steel Sword - given to the player at the start of the game</li>
+<ol>
+<li><strong>Steel Sword</strong> - given to the player at the start of the game</li>
 This will give the player bonus attack.
-<li>## Steel Armour - given to the player at the start of the game</li>
+<li><strong>Steel Armour</strong> - given to the player at the start of the game</li>
 This will give the player bonus defence.
-<li>## Hellen's Gift - given to the player at the start of the game</li>
+<li><strong>Hellen's Gift</strong> - given to the player at the start of the game</li>
 This will give the player bonus health.
-<li>## HP Potion - 15 given to the player at the start of the game, can be purchased at the shop.</li>
+<li><strong>HP Potion</strong> - 15 given to the player at the start of the game, can be purchased at the shop.</li>
 This will heal the player.
-<li>## Potus's Ring - can be obtained by completing the old Lady's quest</li>
+<li><strong>Potus's Ring</strong> - can be obtained by completing the old Lady's quest</li>
 This will give the player chance of double hit.
-<li>## Spirit Trinket - can be obtained by completing the jeweller's quest</li>
-this will give the player chance of evasion(dodge an attack).
+<li><strong>Spirit Trinket</strong> - can be obtained by completing the jeweller's quest</li>
+This will give the player chance of evasion(dodge an attack).
 </ol>
 ## The player's items can be improved at the blacksmith.
 ## After completing the old lady and/or jeweller quest, the items will be activated and the enhance option will appear at the blacksmith.

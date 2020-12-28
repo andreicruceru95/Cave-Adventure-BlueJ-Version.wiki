@@ -320,4 +320,4 @@ The player gains points for each kill or gold he obtains.
 
 ## UML Diagram
 
-![UML](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/UseCase.jpg)
+![UML](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/Top-Level%20Package.png)

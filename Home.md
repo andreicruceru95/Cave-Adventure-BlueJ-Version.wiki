@@ -11,8 +11,6 @@ There are a few soldiers and 'humans' in the fortress. They will communicate wit
 ## Tasks:
 <ol>
 <li>An old lady will ask the player to find her missing husband remains</li>
-![Use Case Diagram] (https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/Old%20Lady%20Quest.JPG)  
-
 <li>A farmer will ask the player to kill the monsters that destroyed his farm</li>
 <li>A jeweller will ask the player to find some materials for his new projects</li>
 <li>A biologist will ask the player to collect flowers</li>
@@ -31,6 +29,7 @@ Outside the fortress:
 <li>The stable - situated in town - will allow the player to buy a horse that will improve it's power and speed(Not yet implemented)</li>
 <li>A corpse - (dessert) - interacting with this will read a note, giving the player more clues.</li>
 </ol>
+![Use Case Diagram] (https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/Old%20Lady%20Quest.JPG)  
 
 ## Main Goal:
 

@@ -321,3 +321,54 @@ The player gains points for each kill or gold he obtains.
 ## UML Diagram
 
 ![UML](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/Top-Level%20Package.png)
+
+
+# Testing
+
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|    
+| 01 | Go through walls  | "w" towards wall | Error message | Error message | |    
+| 02 | Go through trees | "a" towards trees | Error message | Error message | |    
+| 03 | Go through people | "w" towards people | Nothing | Nothing | Nothing will happen unless the person is interactive.| 
+| 04 | Go through people  | "w" towards people | Display interaction | Display interaction | |    
+| 05 | Go through monsters | "w" towards monster | Attack | Attack | |
+| 06 | Attack higher level monster  | "w" towards monster | Lose fight| Lose fight | |    
+| 07 | Attack lower level monster  | "w" towards monster | Win fight Add score | Win fight, score ++ | |    
+| 08 | Go through various items | "s" towards item | Pick item | Pick item | |    
+| 09 | Go through teleport | "w" towards teleport | Teleport | Teleport | |
+| 10 | Quick Teleport  | "teleport" from anywhere | Display list of known locations | Display list of known locations | |    
+| 11 | Quick Teleport | "teleport" -> select destination | Teleport | Teleport | |    
+| 12 | Enhance weapon | "Enhance weapon" from blacksmith | weapon level ++ | weapon level ++, gold amount -- | |
+| 13 | Unlock Ring | Finish quest 'Husband Remains" | Unlock item Ring | item unlocked | |    
+| 14 | Unlock Bracelet | Finish Quest 'Jeweller' | Unlock item Bracelet | item unlocked | |    
+| 15 | Unlock Teleport stone | Talk to drunk person | unlock item teleport stone | item unlocked | |
+| 16 | Unlock Quests  | Talk to any interactive person | set quest active | Quest added to quest list | |    
+| 17 | Finish Quests | Collect materials | set quest inactive | Quest removed from list | |    
+| 18 | Use Potion | "Potion" from anywhere | health restored, potion amount -- | health restored, potion amount -- | |
+| 19 | Buy Potions | "buy potion" from shop menu | select quantity, potion amount ++, gold amount -- | potion amount ++, gold amount -- | |    
+| 20 | Progress through Tower | Clear the floor | Spawn teleport | teleporter spawned | |    
+| 21 | Finish Tower | Kill Red Dragon on 6th floor | Teleport to Spider Cave | Teleport to spider cave | |
+| 22 | Kill monsters  | attack monsters | another monster appears | another monster appears | |    
+| 23 | Collect Mythical Stone | Move towards stone | Display message | Message displayed | |    
+| 24 | Go through Stone spot | Move Towards stone spot | display message | Message displayed | |
+| 24 | Check first interaction | Get the shop in the visual field | display first interaction | Message displayed | |
+| 24 | Check second interaction | Get the shop in the visual field | nothing should happen | nothing happens | |
+| 25 | Change Person image from active to inactive  | Talk to any interactive person | change image | image changed | |
+| 26 | Change player image  | Health drops to 50% | image change | image is changed | |
+
+
+# Evaluation
+<ol>
+<li>Add more equipment type items</li>
+<li>Add methods to equip/discard items</li>
+<li>Add price to items so they can be sold</li>
+<li>Add more maps</li>
+<li>Add more quests</li>
+<li>Find a good balance between player's stats/ monster stats/ player growth rate</li>
+<li>Add level growth to player</li>
+<li>Add a MonsterAI class - it will calculate the distance between each monster inside the visual field and player, and will find the quickest way for the monster to attack the player.</li>
+<li>Add a horse to the stable. The horse will allow the player to move 2 spaces at once, and will make the player stronger</li>
+<li>Add graphics using java.awt and java.swing packages</li>
+<li>Add timer from java.swing. The monsters would be able to move by each second instead of waiting turns</li>
+<li>Split the Game class into other classes(~1400 lines of code atm)</li>
+<li>Make a class for each monster that will inherit values from actor class. This way we can personalise the item drop/ gold drop/ behaviour</li>

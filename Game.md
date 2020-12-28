@@ -47,15 +47,19 @@ In the fortress, you will find a shop, a blacksmith, and a nurse.
 ![Shop](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/Shop.JPG)
 </li>
 <li>The blacksmith allows the player to improve it's items
+
 ![Blacksmith](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/Blacksmith.JPG)
 </li>
 <li>The nurse will heal the player
+
 ![Hospital](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/Hospital.JPG)
 </li>
 Outside the fortress:
 <li>The stable - situated in town - will allow the player to buy a horse that will improve it's power and speed(Not yet implemented)</li>
 <li>A corpse - (dessert) - interacting with this will read a note, giving the player more clues.
+
 ![Corpse](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/Corpse-dessert.JPG)
+
 ![jurnal](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/jurnal-dessert.JPG)
 </li>
 </ol>

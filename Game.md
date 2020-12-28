@@ -42,28 +42,42 @@ There are a few soldiers and 'humans' in the fortress. They will communicate wit
 ## Other Characters:
 
 In the fortress, you will find a shop, a blacksmith, and a nurse.
-<ol><li>The shop allows the player to buy potions and lucky chest keys.</li>
-<li>The blacksmith allows the player to improve it's items</li>
-<li>The nurse will heal the player</li>
+<ol><li>The shop allows the player to buy potions and lucky chest keys.
+
+![Shop](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/Shop.JPG)
+</li>
+<li>The blacksmith allows the player to improve it's items
+![Blacksmith](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/Blacksmith.JPG)
+</li>
+<li>The nurse will heal the player
+![Hospital](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/Hospital.JPG)
+</li>
 Outside the fortress:
 <li>The stable - situated in town - will allow the player to buy a horse that will improve it's power and speed(Not yet implemented)</li>
-<li>A corpse - (dessert) - interacting with this will read a note, giving the player more clues.</li>
+<li>A corpse - (dessert) - interacting with this will read a note, giving the player more clues.
+![Corpse](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/Corpse-dessert.JPG)
+![jurnal](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/jurnal-dessert.JPG)
+</li>
 </ol>
-![Use Case Diagram] (https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/Old%20Lady%20Quest.JPG)  
 
 ## Main Goal:
 
 At the centre of the fortress, a church is located. This is where the player starts the game.
-Next to the player, in the centre of the church, there is a hole. 
+Next to the player, in the centre of the church, there is a stand. 
 When the player interacts with this, a message is displayed: *You need to find the mythical stone and place it here*.
+
+![goal](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/final-goal.JPG)
 
 That is the main goal of the game.
 The player must fight monsters, collect gold, improve it's items, and destroy the Red Dragon, the strongest monster in the game.
-This monster will had a 30% chance to drop the mythical stone, so more attempts might be required.
+This monster will have a 30% chance to drop the mythical stone, so more attempts might be required.
 
 ## The Red Dragon:
 
 The Red Dragon is situated at level 6 of the Tower, one of the game maps. In the tower, the player must slay all the monsters in the room in order to advance to the next level.
+
+![T6](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/tower-6.JPG)
+
 When all the monsters are dead, a teleporter will appear. Interacting with it, the player will be sent to the next floor, where it will face  stronger monsters.
 The Tower is not on the quick-teleport list. In order to enter the tower, the player must cross through the Spider Cave and kill the Spider Queen.
 Once the spider Queen is dead, the teleporter will appear.

@@ -10,11 +10,19 @@ While exploring the fortress, the player will find various items and gold(game c
 There are a few soldiers and 'humans' in the fortress. They will communicate with the player, and give him tasks:
 ## Tasks:
 <ol>
-<li>An old lady will ask the player to find her missing husband remains</li>
-<li>A farmer will ask the player to kill the monsters that destroyed his farm</li>
-<li>A jeweller will ask the player to find some materials for his new projects</li>
-<li>A biologist will ask the player to collect flowers</li>
-<li>A drunk man will give the player a teleport stone, which will allow him to fast-travel to known locations</li>
+<li>An old lady will ask the player to find her missing husband remains
+![Old Lady's Quest](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/Old%20Lady%20Quest.JPG)</li>
+<li>A farmer will ask the player to kill the monsters that destroyed his farm
+![Farmer's quest](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/farmer's%20quest.JPG)</li>
+
+<li>A jeweller will ask the player to find some materials for his new projects
+![Jeweller's quest](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/jeweler's%20quest.JPG)</li>
+
+<li>A biologist will ask the player to collect flowers
+![Biologist's quest](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/biologist%20quest.JPG)</li>
+<li>A drunk man will give the player a teleport stone, which will allow him to fast-travel to known locations
+![Before drunk](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/Drunk-person-dialogue.JPG)
+![After Drunk](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/Drunk-person-dialogue-after.JPG)</li>
 <li>Soldiers will give hints of the maps locations</li></ol> 
 
 ## Activating a quest will change the person's image on the map.

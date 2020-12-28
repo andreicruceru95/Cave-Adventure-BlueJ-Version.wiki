@@ -308,3 +308,16 @@ if the health is restores by any methods, the image will be changed again.
 
 ## Score
 The player gains points for each kill or gold he obtains.
+
+# Diagrams
+## Class Diagram
+
+![Class Diagram](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/Class.JPG)
+
+## Case Diagram
+
+![Use Case](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/UseCase.jpg)
+
+## UML Diagram
+
+![UML](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/UseCase.jpg)

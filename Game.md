@@ -257,11 +257,11 @@ The player can chose weather or not the stats or items will appear on the screen
 
 ![](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/show-items-command.JPG)
 
-![](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/items-2-command.JPG)
+![](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/items-2.JPG)
 
 ![](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/show-stats-command.JPG)
 
-![](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/items-3-command.JPG)
+![](https://github.com/andreicruceru95/App06-Group/blob/main/.jpg/items-3.JPG)
 
 ## Player Location
 One of the help features is allowing the player to track it's progress through the map.
